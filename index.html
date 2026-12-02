@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>InsightForge EDA — Data Profiling Workbench</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a href="#overview" class="brand" data-view="overview">
+        <span class="brand-mark">IF</span>
+        <span class="brand-text">
+          <strong>InsightForge EDA</strong>
+          <span>Analytics &amp; Profiling Suite</span>
+        </span>
+      </a>
+
+      <div class="nav-label">Active dataset</div>
+      <div style="padding: 0 4px 12px;">
+        <select id="datasetSelect" style="width:100%;" onchange="switchDataset(this.value)"></select>
+      </div>
+
+      <div class="nav-label">Workbench</div>
+      <nav class="nav-menu">
+        <a href="#overview" class="nav-item active" data-view="overview">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>
+          <span>Overview &amp; schema</span>
+        </a>
+        <a href="#quality" class="nav-item" data-view="quality">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          <span>Cleaning &amp; outliers</span>
+        </a>
+        <a href="#visualizations" class="nav-item" data-view="visualizations">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>
+          <span>Visualizations</span>
+        </a>
+        <a href="#explorer" class="nav-item" data-view="explorer">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M3 3h18v18H3z"/><path d="M3 9h18"/><path d="M9 21V9"/></svg>
+          <span>Stats &amp; data explorer</span>
+        </a>
+      </nav>
+
+      <div class="sidebar-footer">
+        <div class="session-row"><span class="dot"></span> Analytics active</div>
+        <div>Data profiling suite</div>
+      </div>
+    </aside>
+
+    <div class="main-area">
+      <header class="topbar">
+        <div style="display:flex; align-items:center; gap:12px;">
+          <button class="mobile-toggle" onclick="document.getElementById('sidebar').classList.toggle('open')">Menu</button>
+          <h1 id="pageTitle">Dataset Overview &amp; Schema</h1>
+        </div>
+        <div style="display:flex; gap:10px;">
+          <button class="btn btn-secondary btn-sm" onclick="downloadCleaned()">Download Cleaned CSV</button>
+          <button class="btn btn-primary btn-sm" onclick="setView('overview')">Upload CSV</button>
+        </div>
+      </header>
+      <main class="page-content" id="viewRoot"></main>
+    </div>
+  </div>
+  <div class="toast" id="toast"></div>
+  <script src="app.js"></script>
+</body>
+</html>
