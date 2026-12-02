@@ -1,0 +1,76 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="card">
+  <div class="card-head">
+    <h2>Interactive Custom Chart Builder</h2>
+  </div>
+  <form id="customChartForm" style="display:flex; flex-wrap:wrap; gap:10px; align-items:end; margin-bottom:14px;">
+    <div>
+      <label style="display:block; font-size:0.76rem; color:var(--muted); margin-bottom:4px;">Chart Type</label>
+      <select id="chartType">
+        <option value="histogram">Histogram / Frequency</option>
+        <option value="scatter">Scatter Plot (X vs Y)</option>
+        <option value="bar">Bar Chart (Mean Y by X)</option>
+        <option value="boxplot">Boxplot (Y across X)</option>
+      </select>
+    </div>
+    <div>
+      <label style="display:block; font-size:0.76rem; color:var(--muted); margin-bottom:4px;">X-Axis Column</label>
+      <select id="xCol"></select>
+    </div>
+    <div>
+      <label style="display:block; font-size:0.76rem; color:var(--muted); margin-bottom:4px;">Y-Axis Column (if applicable)</label>
+      <select id="yCol"></select>
+    </div>
+    <button type="submit" class="btn btn-primary">Generate Chart</button>
+  </form>
+  <div id="customChartContainer" style="display:none;" class="chart-box">
+    <img id="customChartImg" src="" alt="Custom Generated Plot" style="max-width:760px;" />
+  </div>
+</section>
+
+<section class="card">
+  <div class="card-head"><h2>Automated Matplotlib &amp; Seaborn Report</h2></div>
+  <div class="charts-grid" id="chartsGrid"></div>
+</section>
+{% endblock %}
+
+{% block scripts %}
+<script>
+  (async function loadViz() {
+    const res = await fetch(`/api/analyze/${encodeURIComponent(ACTIVE_DATASET)}`);
+    const data = await res.json();
+    const ts = Date.now();
+    document.getElementById("chartsGrid").innerHTML = data.charts.map(c => `
+      <div class="chart-box">
+        <h3>${c.title}</h3>
+        <img src="${c.url}?t=${ts}" alt="${c.title}" />
+      </div>
+    `).join("");
+
+    const allCols = data.columns.map(c => `<option value="${c.name}">${c.name}</option>`).join("");
+    const numCols = data.columns.filter(c => c.is_numeric).map(c => `<option value="${c.name}">${c.name}</option>`).join("");
+    document.getElementById("xCol").innerHTML = allCols;
+    document.getElementById("yCol").innerHTML = numCols || allCols;
+  })();
+
+  document.getElementById("customChartForm").onsubmit = async (e) => {
+    e.preventDefault();
+    const res = await fetch("/api/custom-chart", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({
+        dataset: ACTIVE_DATASET,
+        chart_type: document.getElementById("chartType").value,
+        x_col: document.getElementById("xCol").value,
+        y_col: document.getElementById("yCol").value,
+      }),
+    });
+    const data = await res.json();
+    if (!res.ok) { showToast(data.error || "Could not render chart"); return; }
+    document.getElementById("customChartImg").src = `${data.url}?t=${Date.now()}`;
+    document.getElementById("customChartContainer").style.display = "block";
+    showToast("Custom chart rendered");
+  };
+</script>
+{% endblock %}

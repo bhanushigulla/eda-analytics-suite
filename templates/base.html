@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>{{ page_title }} — InsightForge EDA Suite</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}" />
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a href="/?dataset={{ active_key }}" class="brand">
+        <span class="brand-mark">IF</span>
+        <span class="brand-text">
+          <strong>InsightForge EDA</strong>
+          <span>Analytics &amp; Profiling Suite</span>
+        </span>
+      </a>
+
+      <div class="nav-label">Active dataset</div>
+      <div style="padding: 0 4px 12px;">
+        <select id="globalDatasetSelect" style="width:100%;">
+          {% for key, meta in datasets.items() %}
+          <option value="{{ key }}" {% if key == active_key %}selected{% endif %}>{{ meta.name }}</option>
+          {% endfor %}
+        </select>
+      </div>
+
+      <div class="nav-label">Workbench</div>
+      <nav class="nav-menu">
+        <a href="/?dataset={{ active_key }}" class="nav-item nav-ds {% if active_page == 'overview' %}active{% endif %}" data-base="/">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>
+          <span>Overview &amp; schema</span>
+        </a>
+        <a href="/quality?dataset={{ active_key }}" class="nav-item nav-ds {% if active_page == 'quality' %}active{% endif %}" data-base="/quality">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          <span>Cleaning &amp; outliers</span>
+        </a>
+        <a href="/visualizations?dataset={{ active_key }}" class="nav-item nav-ds {% if active_page == 'visualizations' %}active{% endif %}" data-base="/visualizations">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>
+          <span>Visualizations</span>
+        </a>
+        <a href="/explorer?dataset={{ active_key }}" class="nav-item nav-ds {% if active_page == 'explorer' %}active{% endif %}" data-base="/explorer">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M3 3h18v18H3z"/><path d="M3 9h18"/><path d="M9 21V9"/></svg>
+          <span>Stats &amp; data explorer</span>
+        </a>
+      </nav>
+
+      <div class="sidebar-footer">
+        <div class="session-row"><span class="dot"></span> Analytics active</div>
+        <div>Data profiling suite</div>
+      </div>
+    </aside>
+
+    <div class="main-area">
+      <header class="topbar">
+        <div style="display:flex; align-items:center; gap:12px;">
+          <button class="mobile-toggle" onclick="document.getElementById('sidebar').classList.toggle('open')">Menu</button>
+          <h1>{{ page_title }}</h1>
+        </div>
+        <div style="display:flex; gap:10px; align-items:center;">
+          <a href="/api/download-cleaned/{{ active_key }}" id="globalDownloadBtn" class="btn btn-secondary btn-sm">Download Cleaned CSV</a>
+          <a href="/?dataset={{ active_key }}" class="btn btn-primary btn-sm">Upload CSV</a>
+        </div>
+      </header>
+
+      <main class="page-content">
+        {% block content %}{% endblock %}
+      </main>
+    </div>
+  </div>
+
+  <div class="toast" id="toast"></div>
+  <script>
+    let ACTIVE_DATASET = "{{ active_key }}";
+    function showToast(msg) {
+      const t = document.getElementById("toast");
+      t.textContent = msg;
+      t.classList.add("show");
+      setTimeout(() => t.classList.remove("show"), 3500);
+    }
+    document.getElementById("globalDatasetSelect").onchange = (e) => {
+      const next = e.target.value;
+      window.location.href = `${window.location.pathname}?dataset=${encodeURIComponent(next)}`;
+    };
+  </script>
+  {% block scripts %}{% endblock %}
+</body>
+</html>

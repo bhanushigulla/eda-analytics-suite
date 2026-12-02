@@ -1,0 +1,64 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="card">
+  <div class="card-head">
+    <h2>Numeric Statistical Summary (describe)</h2>
+  </div>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>Column</th><th>Mean</th><th>Median</th><th>Std Dev</th><th>Min</th><th>Max</th><th>Skewness</th></tr></thead>
+      <tbody id="statsBody"></tbody>
+    </table>
+  </div>
+</section>
+
+<section class="card">
+  <div class="card-head">
+    <h2>Cleaned Dataset Explorer (Up to 60 Rows)</h2>
+    <input type="text" id="rowFilter" placeholder="Filter rows by keyword..." style="width:240px;" />
+  </div>
+  <div class="table-wrap">
+    <table>
+      <thead id="previewHead"></thead>
+      <tbody id="previewBody"></tbody>
+    </table>
+  </div>
+</section>
+{% endblock %}
+
+{% block scripts %}
+<script>
+  let previewCols = [];
+  let previewRows = [];
+
+  function renderPreview(rows) {
+    document.getElementById("previewBody").innerHTML = rows.map(row =>
+      `<tr>${previewCols.map(c => `<td>${row[c] ?? ""}</td>`).join("")}</tr>`
+    ).join("") || `<tr><td colspan="${previewCols.length || 1}" style="color:var(--muted);">No matching rows.</td></tr>`;
+  }
+
+  (async function loadExplorer() {
+    const res = await fetch(`/api/analyze/${encodeURIComponent(ACTIVE_DATASET)}`);
+    const data = await res.json();
+    document.getElementById("statsBody").innerHTML = data.numeric_stats.map(r => `
+      <tr>
+        <td><strong>${r.column}</strong></td>
+        <td>${r.mean}</td><td>${r.median}</td><td>${r.std}</td>
+        <td>${r.min}</td><td>${r.max}</td><td>${r.skew}</td>
+      </tr>
+    `).join("") || `<tr><td colspan="7" style="color:var(--muted);">No numeric columns available.</td></tr>`;
+
+    previewCols = data.preview_columns;
+    previewRows = data.preview_rows;
+    document.getElementById("previewHead").innerHTML = `<tr>${previewCols.map(c => `<th>${c}</th>`).join("")}</tr>`;
+    renderPreview(previewRows);
+  })();
+
+  document.getElementById("rowFilter").oninput = (e) => {
+    const q = e.target.value.trim().toLowerCase();
+    if (!q) { renderPreview(previewRows); return; }
+    const filtered = previewRows.filter(r => Object.values(r).some(v => String(v).toLowerCase().includes(q)));
+    renderPreview(filtered);
+  };
+</script>
+{% endblock %}

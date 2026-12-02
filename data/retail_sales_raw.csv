@@ -1,0 +1,429 @@
+Order_ID,Order_Date,Region,Category,Channel,Units_Sold,Unit_Price,Discount_Pct,Revenue,Customer_Rating
+ORD-2000,2025-01-01,East,Electronics,Retail Store,4.0,670.41,0.0,2681.64,3.6
+ORD-2001,2025-01-01,North,Electronics,Retail Store,8.0,399.69,10.0,2877.77,4.1
+ORD-2002,2025-01-02,East,Home Office,Retail Store,16.0,102.58,0.0,1641.28,
+ORD-2003,2025-01-03,West,Accessories,Partner,11.0,123.56,0.0,1359.16,4.6
+ORD-2004,2025-01-04,North,Home Office,Retail Store,15.0,173.16,5.0,2467.53,4.0
+ORD-2005,2025-01-04,East,Electronics,Retail Store,12.0,541.41,5.0,6172.07,4.7
+ORD-2006,2025-01-05,East,Electronics,Online,19.0,217.97,25.0,3106.07,5.0
+ORD-2007,2025-01-06,North,Accessories,Partner,10.0,105.22,10.0,946.98,3.7
+ORD-2008,2025-01-07, south ,Home Office,Online,21.0,181.47,0.0,3810.87,4.8
+ORD-2009,2025-01-07,South,Accessories,Partner,4.0,141.37,25.0,424.11,4.9
+ORD-2010,2025-01-08,East,Electronics,Online,2.0,833.03,15.0,1416.15,4.0
+ORD-2011,2025-01-09,West,Accessories,Online,16.0,76.09,15.0,1034.82,3.7
+ORD-2012,2025-01-10,North,Electronics,Online,11.0,689.39,0.0,7583.29,4.8
+ORD-2013,2025-01-10,South,Home Office,Partner,5.0,179.88,20.0,719.52,4.2
+ORD-2014,2025-01-11,East,Home Office,Retail Store,2.0,145.29,0.0,290.58,
+ORD-2015,2025-01-12,West,Electronics,Online,2.0,374.93,10.0,674.87,4.3
+ORD-2016,2025-01-13,North,Accessories,Online,14.0,55.01,10.0,693.13,4.0
+ORD-2017,2025-01-13,North,Home Office,Retail Store,6.0,188.25,,1129.5,4.3
+ORD-2018,2025-01-14,West,Electronics,Online,21.0,383.68,10.0,7251.55,4.7
+ORD-2019,2025-01-15,North,Furniture,Partner,9.0,314.24,0.0,2828.16,4.4
+ORD-2020,2025-01-16,North,Electronics,Online,3.0,464.33,0.0,1392.99,3.8
+ORD-2021,2025-01-16,North,Home Office,Retail Store,15.0,146.84,0.0,2202.6,4.3
+ORD-2022,2025-01-17,South,Furniture,Online,17.0,599.09,15.0,8656.85,3.6
+ORD-2023,2025-01-18,South,Accessories,Retail Store,12.0,178.31,0.0,2139.72,3.4
+ORD-2024,2025-01-19,East,Home Office,Partner,13.0,130.35,0.0,1694.55,4.3
+ORD-2025,2025-01-19,East,Furniture,Retail Store,20.0,518.08,10.0,9325.44,4.6
+ORD-2026,2025-01-20,West,Accessories,Retail Store,10.0,72.82,10.0,655.38,3.1
+ORD-2027,2025-01-21,North,Electronics,Online,12.0,395.62,,4510.07,4.8
+ORD-2028,2025-01-22, south ,Electronics,Online,8.0,378.32,5.0,2875.23,5.0
+ORD-2029,2025-01-22,East,Furniture,Retail Store,7.0,345.87,,1815.82,5.0
+ORD-2030,2025-01-23,South,Furniture,Retail Store,19.0,469.9,10.0,8035.29,2.4
+ORD-2031,2025-01-24,West,Electronics,Retail Store,19.0,660.21,25.0,9407.99,4.5
+ORD-2032,2025-01-25, south ,Accessories,Online,6.0,96.99,5.0,552.84,4.3
+ORD-2033,2025-01-25,East,Accessories,Retail Store,1.0,150.45,10.0,135.4,4.6
+ORD-2034,2025-01-26,North,Accessories,Online,5.0,207.7,5.0,986.58,4.9
+ORD-2035,2025-01-27,North,Furniture,Online,5.0,550.24,15.0,2338.52,4.3
+ORD-2036,2025-01-28,North,Accessories,Online,12.0,185.16,5.0,2110.82,3.3
+ORD-2037,2025-01-28,East,Accessories,Online,,98.52,10.0,1507.36,3.8
+ORD-2038,2025-01-29,West,Home Office,Partner,14.0,161.11,0.0,2255.54,4.2
+ORD-2039,2025-01-30,North,Accessories,Retail Store,7.0,183.04,5.0,1217.22,4.3
+ORD-2040,2025-01-31,North,Home Office,Online,11.0,211.44,5.0,2209.55,4.6
+ORD-2041,2025-01-31,South,Electronics,Partner,20.0,842.22,10.0,15159.96,4.2
+ORD-2042,2025-02-01,North,Home Office,Online,5.0,93.34,0.0,466.7,5.0
+ORD-2043,2025-02-02,South,Electronics,Online,2.0,675.51,5.0,1283.47,3.6
+ORD-2044,2025-02-03,South,Accessories,Online,21.0,207.23,10.0,3916.65,3.8
+ORD-2045,2025-02-03,South,Electronics,Online,2.0,420.28,5.0,798.53,4.7
+ORD-2046,2025-02-04,South,Electronics,Retail Store,5.0,900.41,,4276.95,
+ORD-2047,2025-02-05,West,Electronics,Online,7.0,153.98,25.0,808.4,5.0
+ORD-2048,2025-02-06,South,Accessories,Online,16.0,69.05,5.0,1049.56,3.6
+ORD-2049,2025-02-06,West,Furniture,Partner,15.0,185.38,0.0,2780.7,3.1
+ORD-2050,2025-02-07,,Accessories,Online,7.0,120.18,10.0,757.13,4.0
+ORD-2051,2025-02-08, south ,Accessories,Online,18.0,36.21,5.0,619.19,4.8
+ORD-2052,2025-02-09,North,Furniture,Retail Store,16.0,281.44,10.0,4052.74,3.7
+ORD-2053,2025-02-09,East,Furniture,Partner,6.0,259.54,10.0,1401.52,3.6
+ORD-2054,2025-02-10,South,Furniture,Online,8.0,573.73,0.0,4589.84,4.5
+ORD-2055,2025-02-11,West,Accessories,Online,8.0,148.62,5.0,1129.51,4.2
+ORD-2056,2025-02-12, south ,Electronics,Online,5.0,762.37,15.0,3240.07,4.3
+ORD-2057,2025-02-12,South,Electronics,Retail Store,16.0,286.13,15.0,3891.37,4.0
+ORD-2058,2025-02-13,East,Home Office,Online,13.0,83.96,5.0,1036.91,3.4
+ORD-2059,2025-02-14,,Home Office,Online,14.0,167.52,10.0,2110.75,5.0
+ORD-2060,2025-02-15,West,Accessories,Online,6.0,209.39,10.0,1130.71,3.8
+ORD-2061,2025-02-15,South,Electronics,Partner,12.0,501.96,0.0,6023.52,4.8
+ORD-2062,2025-02-16,South,Electronics,Retail Store,18.0,215.54,,3103.78,3.2
+ORD-2063,2025-02-17,South,Electronics,Online,15.0,219.29,25.0,2467.01,3.8
+ORD-2064,2025-02-18,East,Electronics,Online,21.0,517.59,5.0,10325.92,3.2
+ORD-2065,2025-02-18,East,Home Office,Online,12.0,201.38,10.0,2174.9,3.4
+ORD-2066,2025-02-19,West,Electronics,Retail Store,4.0,871.35,,3136.86,3.3
+ORD-2067,2025-02-20,West,Furniture,Online,3.0,684.63,10.0,1848.5,4.5
+ORD-2068,2025-02-21,North,Home Office,Retail Store,15.0,108.18,5.0,1541.56,4.1
+ORD-2069,2025-02-21,North,Electronics,Retail Store,3.0,841.23,0.0,2523.69,4.4
+ORD-2070,2025-02-22,North,Accessories,Partner,11.0,34.34,10.0,339.97,4.4
+ORD-2071,2025-02-23, south ,Accessories,Partner,10.0,65.97,20.0,527.76,3.3
+ORD-2072,2025-02-24,,Furniture,Online,19.0,701.22,0.0,13323.18,
+ORD-2073,2025-02-24,West,Electronics,Partner,1.0,552.83,5.0,525.19,3.2
+ORD-2074,2025-02-25,North,Home Office,Partner,18.0,155.13,10.0,2513.11,5.0
+ORD-2075,2025-02-26,East,Furniture,Partner,8.0,553.92,15.0,3766.66,4.5
+ORD-2076,2025-02-27,East,Home Office,Retail Store,16.0,125.88,10.0,1812.67,
+ORD-2077,2025-02-27,,Electronics,Retail Store,10.0,191.02,10.0,1719.18,
+ORD-2078,2025-02-28,South,Electronics,Online,12.0,826.66,15.0,8431.93,4.8
+ORD-2079,2025-03-01,East,Accessories,Retail Store,21.0,61.68,20.0,1036.22,3.7
+ORD-2080,2025-03-02,North,Electronics,Online,16.0,881.46,10.0,12693.02,3.4
+ORD-2081,2025-03-02,North,Electronics,Retail Store,13.0,197.39,15.0,2181.16,3.1
+ORD-2082,2025-03-03,West,Furniture,Online,14.0,234.31,5.0,3116.32,5.0
+ORD-2083,2025-03-04,South,Accessories,Online,4.0,54.25,15.0,184.45,4.7
+ORD-2084,2025-03-05,East,Furniture,Online,3.0,441.81,0.0,1325.43,3.9
+ORD-2085,2025-03-05,West,Accessories,Retail Store,11.0,213.8,0.0,2351.8,4.6
+ORD-2086,2025-03-06,South,Home Office,Online,16.0,24.47,0.0,391.52,3.1
+ORD-2087,2025-03-07,West,Furniture,Online,,657.02,0.0,7227.22,4.9
+ORD-2088,2025-03-08,South,Home Office,Online,14.0,180.72,20.0,2024.06,4.3
+ORD-2089,2025-03-08,North,Furniture,Retail Store,,516.95,,7754.25,5.0
+ORD-2090,2025-03-09,West,Electronics,Online,19.0,241.27,15.0,3896.51,4.5
+ORD-2091,2025-03-10,North,Home Office,Online,15.0,76.95,20.0,923.4,3.7
+ORD-2092,2025-03-11,South,Home Office,Retail Store,18.0,142.11,0.0,2557.98,3.2
+ORD-2093,2025-03-11,West,Electronics,Online,7.0,788.83,20.0,4417.45,4.8
+ORD-2094,2025-03-12,North,Home Office,Online,11.0,48.6,20.0,427.68,3.5
+ORD-2095,2025-03-13,North,Furniture,Partner,18.0,466.54,20.0,6718.18,4.6
+ORD-2096,2025-03-14,South,Electronics,Online,16.0,363.85,0.0,5821.6,4.8
+ORD-2097,2025-03-14,South,Accessories,Partner,11.0,166.09,5.0,1735.64,3.6
+ORD-2098,2025-03-15, south ,Electronics,Online,5.0,785.71,0.0,3928.55,4.5
+ORD-2099,2025-03-16,West,Accessories,Online,1.0,130.77,0.0,130.77,4.8
+ORD-2100,2025-03-17,West,Electronics,Partner,19.0,158.42,5.0,2859.48,4.3
+ORD-2101,2025-03-17,East,Home Office,Online,10.0,58.64,,586.4,3.8
+ORD-2102,2025-03-18,North,Electronics,Partner,18.0,548.9,0.0,9880.2,3.1
+ORD-2103,2025-03-19,South,Electronics,Retail Store,4.0,675.26,20.0,2160.83,4.5
+ORD-2104,2025-03-20,West,Accessories,Retail Store,3.0,154.88,5.0,441.41,4.0
+ORD-2105,2025-03-20,North,Furniture,Online,14.0,741.12,10.0,9338.11,3.6
+ORD-2106,2025-03-21,North,Accessories,Online,20.0,197.67,15.0,3360.39,3.8
+ORD-2107,2025-03-22,South,Home Office,Online,15.0,76.42,0.0,1146.3,4.0
+ORD-2108,2025-03-23,North,Electronics,Online,19.0,594.74,20.0,9040.05,5.0
+ORD-2109,2025-03-23,South,Electronics,Online,14.0,631.32,5.0,8396.56,4.1
+ORD-2110,2025-03-24,East,Home Office,Online,1.0,53.78,5.0,51.09,4.8
+ORD-2111,2025-03-25,North,Accessories,Retail Store,8.0,87.75,0.0,702.0,3.7
+ORD-2112,2025-03-26,West,Accessories,Online,5.0,179.52,,897.6,5.0
+ORD-2113,2025-03-26,West,Furniture,Online,5.0,419.88,10.0,1889.46,4.2
+ORD-2114,2025-03-27,North,Electronics,Retail Store,12.0,876.16,10.0,9462.53,
+ORD-2115,2025-03-28,North,Electronics,Online,2.0,266.08,0.0,532.16,3.8
+ORD-2116,2025-03-29,South,Furniture,Partner,21.0,403.77,0.0,8479.17,3.9
+ORD-2117,2025-03-29,,Home Office,Online,8.0,124.13,5.0,943.39,3.5
+ORD-2118,2025-03-30,South,Accessories,Online,14.0,171.49,15.0,2040.73,4.6
+ORD-2119,2025-03-31,South,Home Office,Online,12.0,163.19,10.0,1762.45,4.8
+ORD-2120,2025-04-01, south ,Electronics,Online,5.0,567.26,10.0,2552.67,4.6
+ORD-2121,2025-04-01,North,Electronics,Retail Store,2.0,674.2,5.0,1280.98,4.2
+ORD-2122,2025-04-02,North,Furniture,Retail Store,19.0,588.76,0.0,11186.44,4.3
+ORD-2123,2025-04-03,West,Accessories,Online,18.0,204.78,5.0,3501.74,4.9
+ORD-2124,2025-04-04,South,Furniture,Online,12.0,330.57,5.0,3768.5,4.2
+ORD-2125,2025-04-04,North,Electronics,Retail Store,9.0,218.66,10.0,1771.15,3.9
+ORD-2126,2025-04-05,North,Furniture,Online,6.0,389.81,5.0,2221.92,4.3
+ORD-2127,2025-04-06,West,Accessories,Online,2.0,85.32,0.0,170.64,4.0
+ORD-2128,2025-04-07,South,Home Office,Online,9.0,217.01,15.0,1660.13,4.6
+ORD-2129,2025-04-07,North,Electronics,Online,7.0,595.19,15.0,3541.38,
+ORD-2130,2025-04-08, south ,Electronics,Retail Store,3.0,685.59,0.0,2056.77,3.5
+ORD-2131,2025-04-09,West,Furniture,Partner,4.0,720.61,0.0,2882.44,3.3
+ORD-2132,2025-04-10,North,Electronics,Retail Store,19.0,746.04,0.0,14174.76,3.3
+ORD-2133,2025-04-10,North,Electronics,Online,6.0,826.06,25.0,3717.27,5.0
+ORD-2134,2025-04-11,South,Accessories,Online,17.0,35.13,0.0,597.21,4.2
+ORD-2135,2025-04-12,East,Electronics,Online,8.0,759.34,10.0,5467.25,4.9
+ORD-2136,2025-04-13,East,Home Office,Online,14.0,33.24,25.0,349.02,
+ORD-2137,2025-04-13, south ,Furniture,Retail Store,6.0,740.78,20.0,3555.74,4.0
+ORD-2138,2025-04-14,North,Electronics,Retail Store,20.0,383.35,15.0,6516.95,5.0
+ORD-2139,2025-04-15,West,Accessories,Retail Store,2.0,132.66,0.0,265.32,4.1
+ORD-2140,2025-04-16,North,Electronics,Retail Store,6.0,773.54,25.0,3480.93,
+ORD-2141,2025-04-16,East,Home Office,Online,18.0,71.69,10.0,1161.38,3.7
+ORD-2142,2025-04-17,West,Electronics,Online,19.0,674.91,0.0,12823.29,
+ORD-2143,2025-04-18,North,Accessories,Online,15.0,80.16,5.0,1142.28,3.9
+ORD-2144,2025-04-19,North,Home Office,Online,21.0,130.28,0.0,2735.88,4.5
+ORD-2145,2025-04-19,North,Electronics,Partner,13.0,288.83,0.0,3754.79,5.0
+ORD-2146,2025-04-20,West,Electronics,Online,15.0,852.25,15.0,10866.19,4.5
+ORD-2147,2025-04-21,East,Electronics,Retail Store,16.0,825.12,0.0,13201.92,
+ORD-2148,2025-04-22,South,Electronics,Online,13.0,739.82,0.0,9617.66,3.3
+ORD-2149,2025-04-22,East,Accessories,Online,13.0,42.75,25.0,416.81,3.6
+ORD-2150,2025-04-23,East,Electronics,Partner,5.0,148.87,25.0,558.26,5.0
+ORD-2151,2025-04-24,East,Accessories,Online,12.0,24.93,15.0,254.29,3.9
+ORD-2152,2025-04-25,South,Accessories,Partner,15.0,211.14,20.0,2533.68,2.9
+ORD-2153,2025-04-25,,Home Office,Online,,67.35,5.0,319.91,3.8
+ORD-2154,2025-04-26,West,Electronics,Retail Store,8.0,243.72,10.0,1754.78,4.3
+ORD-2155,2025-04-27,East,Electronics,Online,12.0,801.84,10.0,8659.87,3.8
+ORD-2156,2025-04-28,North,Furniture,Partner,15.0,696.37,5.0,9923.27,4.7
+ORD-2157,2025-04-28,South,Home Office,Online,11.0,174.95,10.0,1732.0,4.9
+ORD-2158,2025-04-29,North,Furniture,Retail Store,15.0,608.21,15.0,7754.68,3.8
+ORD-2159,2025-04-30,East,Furniture,Retail Store,17.0,427.91,20.0,5819.58,4.9
+ORD-2160,2025-05-01,East,Electronics,Partner,8.0,725.06,20.0,4640.38,3.7
+ORD-2161,2025-05-01,South,Electronics,Retail Store,,149.89,0.0,2698.02,5.0
+ORD-2162,2025-05-02,South,Furniture,Online,18.0,710.78,5.0,12154.34,3.9
+ORD-2163,2025-05-03,North,Home Office,Retail Store,15.0,122.31,0.0,1834.65,5.0
+ORD-2164,2025-05-04,North,Home Office,Online,,176.58,25.0,1059.48,4.1
+ORD-2165,2025-05-04,East,Electronics,Partner,11.0,403.65,5.0,4218.14,
+ORD-2166,2025-05-05,North,Accessories,Retail Store,9.0,35.83,10.0,290.22,4.1
+ORD-2167,2025-05-06,South,Electronics,Retail Store,2.0,199.03,0.0,398.06,4.2
+ORD-2168,2025-05-07,North,Furniture,Online,13.0,330.97,5.0,4087.48,3.6
+ORD-2169,2025-05-07,South,Electronics,Online,19.0,489.48,25.0,6975.09,4.4
+ORD-2170,2025-05-08,West,Furniture,Retail Store,6.0,332.92,5.0,1897.64,3.5
+ORD-2171,2025-05-09, south ,Electronics,Partner,11.0,145.48,5.0,1520.27,
+ORD-2172,2025-05-10,West,Accessories,Online,1.0,148.19,5.0,140.78,
+ORD-2173,2025-05-10,South,Furniture,Online,21.0,355.6,0.0,7467.6,4.5
+ORD-2174,2025-05-11,East,Accessories,Retail Store,15.0,217.75,5.0,3102.94,3.6
+ORD-2175,2025-05-12,North,Furniture,Partner,2.0,407.4,20.0,651.84,4.3
+ORD-2176,2025-05-13,,Accessories,Partner,16.0,118.34,0.0,1893.44,4.9
+ORD-2177,2025-05-13,South,Home Office,Online,2.0,121.22,15.0,206.07,
+ORD-2178,2025-05-14,North,Furniture,Retail Store,7.0,215.53,,1508.71,3.9
+ORD-2179,2025-05-15,East,Furniture,Online,13.0,449.67,0.0,5845.71,4.8
+ORD-2180,2025-05-16,South,Electronics,Online,1.0,522.85,10.0,470.57,5.0
+ORD-2181,2025-05-16,,Furniture,Retail Store,1.0,609.53,20.0,487.62,4.0
+ORD-2182,2025-05-17,South,Home Office,Online,21.0,218.56,,4130.78,
+ORD-2183,2025-05-18,East,Accessories,Retail Store,21.0,161.22,5.0,3216.34,4.0
+ORD-2184,2025-05-19,West,Home Office,Online,18.0,83.73,5.0,1431.78,4.5
+ORD-2185,2025-05-19,South,Accessories,Online,1.0,148.84,10.0,133.96,4.8
+ORD-2186,2025-05-20,South,Electronics,Online,10.0,754.36,5.0,7166.42,3.8
+ORD-2187,2025-05-21,South,Home Office,Online,17.0,156.81,0.0,2665.77,5.0
+ORD-2188,2025-05-22,South,Home Office,Retail Store,11.0,657.8000000000001,20.0,1113.2,4.2
+ORD-2189,2025-05-22,West,Electronics,Online,16.0,599.95,5.0,9119.24,4.0
+ORD-2190,2025-05-23,North,Home Office,Online,3.0,200.06,0.0,600.18,4.4
+ORD-2191,2025-05-24,West,Accessories,Online,14.0,104.46,15.0,8079.955,4.2
+ORD-2192,2025-05-25,,Furniture,Retail Store,12.0,299.69,10.0,3236.65,4.2
+ORD-2193,2025-05-25,,Accessories,Retail Store,13.0,97.24,0.0,1264.12,2.8
+ORD-2194,2025-05-26,South,Accessories,Online,20.0,111.49,0.0,2229.8,5.0
+ORD-2195,2025-05-27,West,Electronics,Online,15.0,510.18,10.0,6887.43,
+ORD-2196,2025-05-28,,Electronics,Online,17.0,920.43,15.0,13300.21,4.2
+ORD-2197,2025-05-28, south ,Furniture,Online,19.0,678.69,20.0,10316.09,4.8
+ORD-2198,2025-05-29, south ,Home Office,Online,17.0,141.88,5.0,2291.36,4.1
+ORD-2199,2025-05-30,North,Furniture,Partner,19.0,345.41,5.0,6234.65,4.0
+ORD-2200,2025-05-31,North,Home Office,Partner,17.0,206.09,,3153.18,4.9
+ORD-2201,2025-05-31,,Electronics,Partner,10.0,548.23,10.0,4934.07,3.7
+ORD-2202,2025-06-01,South,Electronics,Online,21.0,614.19,0.0,12897.99,4.1
+ORD-2203,2025-06-02,West,Home Office,Retail Store,2.0,72.87,0.0,145.74,4.7
+ORD-2204,2025-06-03,East,Accessories,Online,7.0,31.83,5.0,211.67,4.3
+ORD-2205,2025-06-03,North,Electronics,Retail Store,16.0,186.42,0.0,2982.72,
+ORD-2206,2025-06-04,East,Home Office,Online,8.0,71.19,0.0,569.52,3.5
+ORD-2207,2025-06-05,South,Home Office,Retail Store,7.0,85.43,25.0,448.51,3.1
+ORD-2208,2025-06-06,South,Accessories,Online,2.0,30.38,5.0,57.72,4.6
+ORD-2209,2025-06-06, south ,Electronics,Partner,11.0,165.87,5.0,1733.34,4.6
+ORD-2210,2025-06-07,East,Home Office,Online,20.0,476.06,0.0,1831.0,4.9
+ORD-2211,2025-06-08,North,Furniture,Online,,605.4,0.0,3632.4,5.0
+ORD-2212,2025-06-09,West,Electronics,Retail Store,17.0,756.58,15.0,10932.58,4.2
+ORD-2213,2025-06-09,North,Furniture,Online,4.0,527.88,10.0,1900.37,4.4
+ORD-2214,2025-06-10,South,Electronics,Online,1.0,845.12,15.0,718.35,4.8
+ORD-2215,2025-06-11,North,Home Office,Online,4.0,79.87,,271.56,3.3
+ORD-2216,2025-06-12, south ,Home Office,Retail Store,7.0,82.3,15.0,489.68,4.1
+ORD-2217,2025-06-12,North,Electronics,Partner,14.0,809.17,15.0,9629.12,3.9
+ORD-2218,2025-06-13,East,Home Office,Online,7.0,114.99,0.0,804.93,4.4
+ORD-2219,2025-06-14,South,Home Office,Online,12.0,29.76,10.0,321.41,5.0
+ORD-2220,2025-06-15,West,Electronics,Online,12.0,693.87,0.0,8326.44,4.1
+ORD-2221,2025-06-15,West,Electronics,Online,5.0,774.47,5.0,3678.73,3.8
+ORD-2222,2025-06-16, south ,Furniture,Online,11.0,729.96,,6825.13,3.6
+ORD-2223,2025-06-17,North,Home Office,Online,16.0,154.87,20.0,1982.34,3.6
+ORD-2224,2025-06-18,North,Home Office,Online,14.0,165.68,,1855.62,
+ORD-2225,2025-06-18,South,Home Office,Online,18.0,195.33,,3515.94,
+ORD-2226,2025-06-19,West,Home Office,Retail Store,3.0,217.82,10.0,588.11,4.7
+ORD-2227,2025-06-20,South,Home Office,Partner,15.0,202.02,0.0,3030.3,4.2
+ORD-2228,2025-06-21,West,Home Office,Online,14.0,51.29,0.0,718.06,4.0
+ORD-2229,2025-06-21,East,Home Office,Online,13.0,154.16,10.0,1803.67,4.1
+ORD-2230,2025-06-22,South,Home Office,Online,21.0,55.19,10.0,1043.09,4.0
+ORD-2231,2025-06-23,North,Home Office,Retail Store,,216.67,15.0,3499.22,4.9
+ORD-2232,2025-06-24,North,Home Office,Online,10.0,169.26,0.0,1692.6,3.3
+ORD-2233,2025-06-24,East,Home Office,Partner,,214.67,5.0,1427.56,3.1
+ORD-2234,2025-06-25,,Electronics,Online,7.0,841.87,0.0,5893.09,4.4
+ORD-2235,2025-06-26,East,Electronics,Online,15.0,4196.972000000001,0.0,12106.65,3.4
+ORD-2236,2025-06-27,South,Accessories,Retail Store,,142.41,10.0,1281.69,4.3
+ORD-2237,2025-06-27,South,Home Office,Online,13.0,136.25,10.0,1594.12,4.4
+ORD-2238,2025-06-28,,Electronics,Retail Store,19.0,593.9,0.0,11284.1,3.1
+ORD-2239,2025-06-29,South,Furniture,Online,13.0,737.49,5.0,9108.0,4.1
+ORD-2240,2025-06-30,West,Accessories,Online,8.0,79.97,5.0,607.77,4.5
+ORD-2241,2025-06-30,North,Home Office,Retail Store,8.0,23.63,10.0,170.14,3.8
+ORD-2242,2025-07-01,East,Home Office,Retail Store,17.0,74.55,20.0,1013.88,3.6
+ORD-2243,2025-07-02,West,Accessories,Retail Store,,184.43,5.0,1051.25,4.9
+ORD-2244,2025-07-03, south ,Accessories,Online,8.0,31.51,10.0,226.87,
+ORD-2245,2025-07-03,West,Accessories,Retail Store,2.0,79.57,10.0,143.23,4.2
+ORD-2246,2025-07-04,North,Home Office,Online,11.0,157.18,10.0,1556.08,4.6
+ORD-2247,2025-07-05,East,Home Office,Online,10.0,39.36,0.0,393.6,3.6
+ORD-2248,2025-07-06,South,Electronics,Online,19.0,732.25,10.0,12521.48,4.5
+ORD-2249,2025-07-06,West,Furniture,Retail Store,16.0,360.44,25.0,4325.28,3.7
+ORD-2250,2025-07-07,South,Electronics,Online,11.0,255.19,,2245.67,4.4
+ORD-2251,2025-07-08,South,Furniture,Retail Store,13.0,343.26,10.0,4016.14,4.1
+ORD-2252,2025-07-09,North,Accessories,Partner,4.0,66.72,0.0,266.88,4.8
+ORD-2253,2025-07-09,North,Home Office,Online,21.0,193.12,10.0,3649.97,4.7
+ORD-2254,2025-07-10,South,Furniture,Online,9.0,218.14,5.0,1865.1,4.7
+ORD-2255,2025-07-11,North,Furniture,Online,3.0,660.1,25.0,1485.22,3.6
+ORD-2256,2025-07-12,West,Electronics,Retail Store,21.0,605.5,10.0,11443.95,4.3
+ORD-2257,2025-07-12,,Electronics,Online,11.0,285.27,5.0,2981.07,3.8
+ORD-2258,2025-07-13,North,Electronics,Partner,5.0,339.69,20.0,1358.76,5.0
+ORD-2259,2025-07-14,East,Furniture,Online,2.0,422.13,5.0,802.05,4.0
+ORD-2260,2025-07-15,South,Accessories,Retail Store,4.0,75.71,20.0,242.27,4.1
+ORD-2261,2025-07-15,North,Furniture,Online,20.0,324.36,5.0,6162.84,3.7
+ORD-2262,2025-07-16,South,Furniture,Retail Store,4.0,723.12,0.0,2892.48,4.1
+ORD-2263,2025-07-17,South,Electronics,Retail Store,6.0,929.39,0.0,5576.34,3.6
+ORD-2264,2025-07-18,South,Home Office,Online,16.0,84.61,20.0,1083.01,4.4
+ORD-2265,2025-07-18, south ,Home Office,Retail Store,8.0,216.82,10.0,1561.1,4.5
+ORD-2266,2025-07-19,North,Furniture,Partner,16.0,712.59,5.0,10831.37,3.5
+ORD-2267,2025-07-20,North,Accessories,Online,17.0,154.21,0.0,2621.57,3.7
+ORD-2268,2025-07-21,East,Home Office,Online,7.0,89.57,0.0,626.99,4.5
+ORD-2269,2025-07-21,South,Accessories,Partner,19.0,75.03,10.0,1283.01,3.9
+ORD-2270,2025-07-22,South,Home Office,Online,1.0,119.0,0.0,119.0,4.4
+ORD-2271,2025-07-23,South,Electronics,Partner,21.0,330.49,10.0,6246.26,3.5
+ORD-2272,2025-07-24,,Electronics,Partner,10.0,791.53,15.0,6728.0,5.0
+ORD-2273,2025-07-24,South,Electronics,Online,10.0,361.55,15.0,3073.18,2.6
+ORD-2274,2025-07-25,West,Home Office,Online,3.0,109.02,10.0,294.35,4.2
+ORD-2275,2025-07-26,West,Furniture,Online,5.0,510.06,0.0,2550.3,4.3
+ORD-2276,2025-07-27,North,Accessories,Retail Store,7.0,104.08,0.0,728.56,4.6
+ORD-2277,2025-07-27,East,Home Office,Online,20.0,175.89,20.0,2814.24,3.5
+ORD-2278,2025-07-28,East,Electronics,Retail Store,17.0,244.57,0.0,4157.69,4.0
+ORD-2279,2025-07-29, south ,Home Office,Online,13.0,98.45,20.0,1023.88,4.1
+ORD-2280,2025-07-30,East,Home Office,Partner,3.0,116.08,15.0,296.0,3.9
+ORD-2281,2025-07-30,North,Electronics,Online,19.0,682.67,5.0,12322.19,4.5
+ORD-2282,2025-07-31,South,Furniture,Online,4.0,378.82,0.0,1515.28,3.9
+ORD-2283,2025-08-01,South,Electronics,Online,4.0,601.68,,2166.05,4.8
+ORD-2284,2025-08-02,North,Furniture,Online,12.0,638.34,25.0,37342.89,3.8
+ORD-2285,2025-08-02,South,Furniture,Online,18.0,707.48,0.0,12734.64,3.3
+ORD-2286,2025-08-03,West,Electronics,Partner,20.0,929.11,10.0,16723.98,4.6
+ORD-2287,2025-08-04,South,Accessories,Retail Store,18.0,56.88,10.0,921.46,4.0
+ORD-2288,2025-08-05,,Electronics,Partner,20.0,748.15,0.0,14963.0,3.7
+ORD-2289,2025-08-05,North,Accessories,Online,21.0,159.23,10.0,3009.45,4.5
+ORD-2290,2025-08-06,North,Furniture,Retail Store,11.0,602.93,0.0,6632.23,4.2
+ORD-2291,2025-08-07,South,Electronics,Online,8.0,869.59,0.0,6956.72,4.5
+ORD-2292,2025-08-08,West,Home Office,Partner,13.0,177.8,15.0,1964.69,
+ORD-2293,2025-08-08,East,Electronics,Retail Store,9.0,333.81,0.0,3004.29,4.3
+ORD-2294,2025-08-09,North,Home Office,Retail Store,17.0,104.77,0.0,1781.09,4.6
+ORD-2295,2025-08-10,North,Electronics,Online,15.0,203.11,5.0,2894.32,
+ORD-2296,2025-08-11,West,Electronics,Retail Store,5.0,376.72,15.0,1601.06,3.6
+ORD-2297,2025-08-11,,Home Office,Retail Store,7.0,48.03,20.0,268.97,4.7
+ORD-2298,2025-08-12,West,Furniture,Online,6.0,152.65,25.0,686.92,4.7
+ORD-2299,2025-08-13,North,Electronics,Online,16.0,742.42,5.0,11284.78,3.4
+ORD-2300,2025-08-14,West,Home Office,Online,5.0,30.6,0.0,153.0,3.4
+ORD-2301,2025-08-14,West,Furniture,Retail Store,20.0,153.24,5.0,2911.56,3.7
+ORD-2302,2025-08-15,North,Accessories,Partner,21.0,202.62,,4255.02,4.3
+ORD-2303,2025-08-16,South,Home Office,Online,12.0,204.04,0.0,2448.48,3.8
+ORD-2304,2025-08-17,North,Accessories,Retail Store,8.0,194.74,0.0,1557.92,3.8
+ORD-2305,2025-08-17,North,Accessories,Retail Store,13.0,214.29,10.0,2507.19,3.3
+ORD-2306,2025-08-18,East,Accessories,Online,14.0,213.15,0.0,2984.1,
+ORD-2307,2025-08-19,East,Electronics,Partner,6.0,716.06,0.0,4296.36,4.9
+ORD-2308,2025-08-20,North,Electronics,Online,13.0,869.66,,10175.02,4.0
+ORD-2309,2025-08-20,South,Electronics,Retail Store,5.0,177.07,10.0,796.82,4.9
+ORD-2310,2025-08-21,North,Accessories,Retail Store,8.0,33.06,20.0,211.58,
+ORD-2311,2025-08-22,East,Electronics,Retail Store,5.0,365.12,0.0,1825.6,5.0
+ORD-2312,2025-08-23,West,Home Office,Retail Store,16.0,154.98,0.0,2479.68,3.3
+ORD-2313,2025-08-23,South,Accessories,Online,7.0,124.58,5.0,828.46,4.5
+ORD-2314,2025-08-24,South,Electronics,Online,11.0,210.61,20.0,1853.37,3.8
+ORD-2315,2025-08-25,North,Electronics,Retail Store,17.0,820.5,0.0,13948.5,4.5
+ORD-2316,2025-08-26,East,Electronics,Partner,21.0,649.06,0.0,13630.26,
+ORD-2317,2025-08-26,North,Furniture,Online,17.0,329.05,5.0,5314.16,4.0
+ORD-2318,2025-08-27,West,Furniture,Partner,20.0,606.3,,10307.1,4.8
+ORD-2319,2025-08-28,West,Electronics,Partner,6.0,921.66,5.0,5253.46,4.6
+ORD-2320,2025-08-29,South,Electronics,Retail Store,18.0,817.49,,11771.86,4.6
+ORD-2321,2025-08-29,North,Home Office,Online,9.0,170.2,10.0,1378.62,4.6
+ORD-2322,2025-08-30,North,Home Office,Online,16.0,25.43,,386.54,3.7
+ORD-2323,2025-08-31,North,Furniture,Retail Store,21.0,202.16,0.0,4245.36,4.1
+ORD-2324,2025-09-01,,Electronics,Partner,12.0,259.63,10.0,2804.0,4.8
+ORD-2325,2025-09-01,North,Home Office,Online,9.0,196.16,0.0,1765.44,3.0
+ORD-2326,2025-09-02, south ,Accessories,Online,10.0,156.79,10.0,1411.11,4.9
+ORD-2327,2025-09-03,North,Accessories,Partner,9.0,157.13,0.0,1414.17,4.8
+ORD-2328,2025-09-04,North,Furniture,Retail Store,15.0,317.18,,4519.81,3.9
+ORD-2329,2025-09-04,West,Accessories,Retail Store,18.0,216.1,10.0,3500.82,
+ORD-2330,2025-09-05,North,Electronics,Online,20.0,259.18,0.0,5183.6,4.3
+ORD-2331,2025-09-06,South,Home Office,Online,17.0,131.15,20.0,1783.64,3.7
+ORD-2332,2025-09-07,West,Accessories,Retail Store,3.0,96.95,0.0,290.85,3.6
+ORD-2333,2025-09-07,South,Furniture,Retail Store,10.0,460.54,20.0,3684.32,4.0
+ORD-2334,2025-09-08,East,Electronics,Online,21.0,340.75,0.0,7155.75,5.0
+ORD-2335,2025-09-09,North,Home Office,Online,18.0,169.98,20.0,2447.71,3.0
+ORD-2336,2025-09-10,East,Electronics,Online,18.0,934.12,10.0,15132.74,4.5
+ORD-2337,2025-09-10,North,Accessories,Retail Store,8.0,210.84,5.0,1602.38,5.0
+ORD-2338,2025-09-11,East,Electronics,Retail Store,2.0,899.23,0.0,1798.46,4.2
+ORD-2339,2025-09-12,North,Home Office,Online,,62.78,15.0,53.36,4.1
+ORD-2340,2025-09-13,South,Home Office,Partner,1.0,121.76,0.0,121.76,3.6
+ORD-2341,2025-09-13, south ,Home Office,Retail Store,6.0,38.66,0.0,231.96,
+ORD-2342,2025-09-14,West,Accessories,Retail Store,2.0,44.68,0.0,89.36,3.7
+ORD-2343,2025-09-15,,Electronics,Online,19.0,380.22,10.0,6501.76,4.4
+ORD-2344,2025-09-16,East,Electronics,Online,5.0,766.26,0.0,3831.3,
+ORD-2345,2025-09-16,West,Electronics,Online,2.0,323.55,15.0,550.04,4.6
+ORD-2346,2025-09-17,North,Home Office,Partner,11.0,33.51,15.0,313.32,3.7
+ORD-2347,2025-09-18,South,Accessories,Retail Store,17.0,186.67,15.0,2697.38,4.2
+ORD-2348,2025-09-19,,Furniture,Partner,8.0,338.87,10.0,2439.86,4.6
+ORD-2349,2025-09-19,East,Home Office,Online,11.0,178.95,0.0,1968.45,3.9
+ORD-2350,2025-09-20,South,Electronics,Online,11.0,406.89,0.0,4475.79,4.4
+ORD-2351,2025-09-21,North,Accessories,Online,6.0,167.02,10.0,901.91,3.6
+ORD-2352,2025-09-22,West,Furniture,Online,8.0,495.52,15.0,3369.54,3.7
+ORD-2353,2025-09-22,North,Furniture,Retail Store,7.0,280.57,,1767.59,4.3
+ORD-2354,2025-09-23,North,Accessories,Online,3.0,152.79,0.0,458.37,5.0
+ORD-2355,2025-09-24,South,Electronics,Retail Store,20.0,355.23,0.0,7104.6,3.2
+ORD-2356,2025-09-25,East,Accessories,Online,6.0,37.32,0.0,223.92,4.5
+ORD-2357,2025-09-25,South,Accessories,Online,18.0,57.34,5.0,980.51,
+ORD-2358,2025-09-26,North,Home Office,Online,11.0,189.66,10.0,1877.63,3.8
+ORD-2359,2025-09-27,South,Electronics,Online,13.0,172.63,10.0,2019.77,3.4
+ORD-2360,2025-09-28,North,Electronics,Online,9.0,682.4,0.0,6141.6,3.8
+ORD-2361,2025-09-28,East,Accessories,Online,17.0,43.25,5.0,698.49,3.8
+ORD-2362,2025-09-29,East,Electronics,Online,16.0,141.92,15.0,1930.11,3.1
+ORD-2363,2025-09-30,South,Furniture,Online,18.0,339.47,10.0,5499.41,4.8
+ORD-2364,2025-10-01,North,Furniture,Online,11.0,270.04,0.0,2970.44,
+ORD-2365,2025-10-01,West,Home Office,Online,9.0,207.59,0.0,1868.31,3.8
+ORD-2366,2025-10-02,North,Electronics,Online,3.0,591.02,15.0,1507.1,
+ORD-2367,2025-10-03, south ,Electronics,Online,8.0,218.61,10.0,1573.99,4.6
+ORD-2368,2025-10-04,South,Electronics,Online,11.0,694.58,0.0,7640.38,4.3
+ORD-2369,2025-10-04,South,Furniture,Retail Store,5.0,533.03,20.0,2132.12,4.4
+ORD-2370,2025-10-05,West,Accessories,Online,19.0,60.07,20.0,913.06,
+ORD-2371,2025-10-06,,Home Office,Online,1.0,212.37,10.0,191.13,4.3
+ORD-2372,2025-10-07,East,Electronics,Retail Store,2.0,706.31,0.0,1412.62,3.1
+ORD-2373,2025-10-07,South,Accessories,Online,12.0,208.3,15.0,2124.66,4.2
+ORD-2374,2025-10-08,South,Home Office,Online,15.0,148.4,,2226.0,4.2
+ORD-2375,2025-10-09,South,Home Office,Retail Store,1.0,84.15,5.0,79.94,4.3
+ORD-2376,2025-10-10,East,Furniture,Online,17.0,712.03,5.0,11499.28,3.9
+ORD-2377,2025-10-10,North,Electronics,Online,14.0,269.01,15.0,3201.22,3.8
+ORD-2378,2025-10-11,North,Electronics,Online,20.0,819.16,5.0,15564.04,3.8
+ORD-2379,2025-10-12,South,Electronics,Retail Store,13.0,664.91,0.0,8643.83,5.0
+ORD-2380,2025-10-13,South,Electronics,Partner,18.0,301.04,0.0,5418.72,4.8
+ORD-2381,2025-10-13,South,Home Office,Retail Store,19.0,51.14,0.0,971.66,
+ORD-2382,2025-10-14,East,Electronics,Retail Store,1.0,148.74,15.0,821.7950000000001,3.8
+ORD-2383,2025-10-15,South,Electronics,Online,7.0,827.42,0.0,5791.94,4.5
+ORD-2384,2025-10-16,West,Electronics,Partner,14.0,892.32,15.0,10618.61,
+ORD-2385,2025-10-16,North,Home Office,Online,17.0,89.5,10.0,1369.35,
+ORD-2386,2025-10-17,,Home Office,Retail Store,10.0,150.33,5.0,1428.14,4.7
+ORD-2387,2025-10-18,South,Electronics,Partner,11.0,674.25,0.0,7416.75,3.5
+ORD-2388,2025-10-19,South,Home Office,Retail Store,12.0,31.21,,374.52,3.8
+ORD-2389,2025-10-19,East,Furniture,Partner,5.0,279.53,25.0,1048.24,4.5
+ORD-2390,2025-10-20,West,Electronics,Online,9.0,193.07,25.0,1303.22,4.1
+ORD-2391,2025-10-21,West,Home Office,Retail Store,14.0,33.33,0.0,466.62,2.5
+ORD-2392,2025-10-22,West,Electronics,Online,7.0,564.39,,3358.12,3.2
+ORD-2393,2025-10-22,South,Home Office,Online,13.0,40.17,20.0,417.77,3.0
+ORD-2394,2025-10-23,West,Home Office,Online,11.0,47.51,25.0,391.96,5.0
+ORD-2395,2025-10-24,,Furniture,Online,21.0,626.89,25.0,9873.52,4.0
+ORD-2396,2025-10-25,South,Furniture,Retail Store,7.0,305.6,10.0,1925.28,
+ORD-2397,2025-10-25,North,Electronics,Online,17.0,635.32,0.0,10800.44,4.5
+ORD-2398,2025-10-26, south ,Furniture,Retail Store,3.0,470.24,20.0,1128.58,4.2
+ORD-2399,2025-10-27,West,Electronics,Online,16.0,280.63,15.0,3816.57,3.7
+ORD-2400,2025-10-28,South,Accessories,Partner,,211.84,5.0,3219.97,5.0
+ORD-2401,2025-10-28,South,Electronics,Partner,8.0,670.87,5.0,5098.61,5.0
+ORD-2402,2025-10-29,,Home Office,Online,13.0,54.76,5.0,676.29,4.4
+ORD-2403,2025-10-30,East,Electronics,Online,20.0,424.55,15.0,7217.35,3.6
+ORD-2404,2025-10-31,East,Electronics,Online,6.0,609.22,10.0,3289.79,4.6
+ORD-2405,2025-10-31,South,Home Office,Partner,1.0,82.12,15.0,69.8,4.4
+ORD-2406,2025-11-01,West,Electronics,Retail Store,19.0,636.72,0.0,12097.68,4.6
+ORD-2407,2025-11-02,South,Home Office,Retail Store,9.0,177.08,15.0,1354.66,5.0
+ORD-2408,2025-11-03,South,Accessories,Retail Store,18.0,172.61,0.0,3106.98,4.4
+ORD-2409,2025-11-03,North,Accessories,Partner,19.0,140.48,10.0,2402.21,4.7
+ORD-2410,2025-11-04,South,Electronics,Online,6.0,444.85,10.0,2402.19,4.5
+ORD-2411,2025-11-05,West,Electronics,Partner,2.0,385.66,0.0,771.32,3.7
+ORD-2412,2025-11-06,South,Home Office,Online,10.0,183.77,15.0,1562.04,
+ORD-2413,2025-11-06,South,Accessories,Online,11.0,37.78,10.0,374.02,3.7
+ORD-2414,2025-11-07,North,Furniture,Online,5.0,603.47,15.0,2564.75,3.9
+ORD-2415,2025-11-08,South,Home Office,Online,17.0,44.4,10.0,679.32,3.4
+ORD-2416,2025-11-09,East,Accessories,Retail Store,8.0,34.77,0.0,278.16,4.1
+ORD-2417,2025-11-09,East,Accessories,Retail Store,2.0,216.45,10.0,389.61,5.0
+ORD-2418,2025-11-10,West,Home Office,Online,12.0,209.72,15.0,2139.14,3.9
+ORD-2419,2025-11-11,West,Accessories,Retail Store,8.0,118.41,15.0,805.19,4.4
+ORD-2257,2025-07-12,,Electronics,Online,11.0,285.27,5.0,2981.07,3.8
+ORD-2331,2025-09-06,South,Home Office,Online,17.0,131.15,20.0,1783.64,3.7
+ORD-2315,2025-08-25,North,Electronics,Retail Store,17.0,820.5,0.0,13948.5,4.5
+ORD-2367,2025-10-03, south ,Electronics,Online,8.0,218.61,10.0,1573.99,4.6
+ORD-2364,2025-10-01,North,Furniture,Online,11.0,270.04,0.0,2970.44,
+ORD-2295,2025-08-10,North,Electronics,Online,15.0,203.11,5.0,2894.32,
+ORD-2233,2025-06-24,East,Home Office,Partner,,214.67,5.0,1427.56,3.1
+ORD-2106,2025-03-21,North,Accessories,Online,20.0,197.67,15.0,3360.39,3.8

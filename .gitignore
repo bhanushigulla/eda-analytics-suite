@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.db
+.env
+.pytest_cache/
+static/charts/
+data/cleaned/
+data/uploads/
+data/reports_cache/

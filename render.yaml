@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: insightforge-eda-suite
+    runtime: python
+    buildCommand: pip install -r requirements.txt && python generate_datasets.py
+    startCommand: gunicorn -w 2 -b 0.0.0.0:$PORT "app:create_app()"
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.13.5

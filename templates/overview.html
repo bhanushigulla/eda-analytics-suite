@@ -1,0 +1,89 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="card">
+  <div class="card-head">
+    <h2>Upload Custom Dataset (CSV)</h2>
+  </div>
+  <p style="color:var(--muted); font-size:0.88rem; margin-bottom:12px;">
+    Supports UTF-8, Windows-1252, Latin-1, and UTF-16 CSV files with automatic delimiter detection (comma, semicolon, tab). Uploaded datasets remain available in the sidebar across all workbench pages.
+  </p>
+  <form id="uploadForm" style="display:flex; gap:12px; align-items:center; flex-wrap:wrap;">
+    <input type="file" id="csvInput" accept=".csv" required />
+    <button type="submit" class="btn btn-primary">Upload &amp; Run EDA</button>
+  </form>
+</section>
+
+<section class="stats-grid">
+  <div class="stat-card"><div class="label">Raw Rows</div><div class="value" id="kRaw">0</div></div>
+  <div class="stat-card"><div class="label">Cleaned Rows</div><div class="value" id="kClean">0</div></div>
+  <div class="stat-card"><div class="label">Duplicates Removed</div><div class="value" id="kDupes">0</div></div>
+  <div class="stat-card"><div class="label">Missing Imputed</div><div class="value" id="kMissing">0</div></div>
+  <div class="stat-card"><div class="label">Columns</div><div class="value" id="kCols">0</div></div>
+</section>
+
+<section class="card">
+  <div class="card-head">
+    <h2 id="reportTitle">Loading dataset profile...</h2>
+    <a href="/quality?dataset={{ active_key }}" class="btn btn-secondary btn-sm">Inspect Cleaning Audit &rarr;</a>
+  </div>
+  <p id="reportDesc" style="color:var(--muted); font-size:0.9rem; margin-bottom:12px;"></p>
+  <ul class="insights" id="insightsList"></ul>
+</section>
+
+<section class="card">
+  <div class="card-head">
+    <h2>Column Schema &amp; Data Quality Summary</h2>
+  </div>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>Column Name</th><th>Data Type</th><th>Unique Values</th><th>Missing (Raw)</th><th>Missing %</th></tr></thead>
+      <tbody id="schemaBody"></tbody>
+    </table>
+  </div>
+</section>
+{% endblock %}
+
+{% block scripts %}
+<script>
+  async function loadOverview() {
+    const res = await fetch(`/api/analyze/${encodeURIComponent(ACTIVE_DATASET)}`);
+    const data = await res.json();
+    const s = data.cleaning_summary;
+    document.getElementById("kRaw").textContent = s.initial_rows;
+    document.getElementById("kClean").textContent = s.cleaned_rows;
+    document.getElementById("kDupes").textContent = s.duplicates_removed;
+    document.getElementById("kMissing").textContent = s.missing_cells_before;
+    document.getElementById("kCols").textContent = data.columns.length;
+    document.getElementById("reportTitle").textContent = data.title;
+    document.getElementById("reportDesc").textContent = data.description;
+    document.getElementById("insightsList").innerHTML = data.insights.map(i => `<li>${i}</li>`).join("");
+
+    document.getElementById("schemaBody").innerHTML = data.columns.map(c => `
+      <tr>
+        <td><strong>${c.name}</strong></td>
+        <td><code>${c.dtype}</code></td>
+        <td>${c.unique}</td>
+        <td>${c.missing_before}</td>
+        <td>${c.missing_pct}%</td>
+      </tr>
+    `).join("");
+  }
+
+  document.getElementById("uploadForm").onsubmit = async (e) => {
+    e.preventDefault();
+    const file = document.getElementById("csvInput").files[0];
+    if (!file) return;
+    const fd = new FormData();
+    fd.append("file", file);
+    const res = await fetch("/api/upload", { method: "POST", body: fd });
+    const data = await res.json();
+    if (!res.ok) { showToast(data.error || "Upload failed"); return; }
+    showToast(`Analyzed ${file.name}`);
+    setTimeout(() => {
+      window.location.href = `/?dataset=${encodeURIComponent(data.slug)}`;
+    }, 500);
+  };
+
+  loadOverview();
+</script>
+{% endblock %}

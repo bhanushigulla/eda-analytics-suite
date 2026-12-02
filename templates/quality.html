@@ -1,0 +1,68 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="stats-grid">
+  <div class="stat-card"><div class="label">Initial Rows</div><div class="value" id="qInit">0</div></div>
+  <div class="stat-card"><div class="label">Deduplicated Rows</div><div class="value" id="qClean">0</div></div>
+  <div class="stat-card"><div class="label">Missing Before &rarr; After</div><div class="value" id="qMiss">0 &rarr; 0</div></div>
+  <div class="stat-card"><div class="label">Outliers IQR-Capped</div><div class="value" id="qOut">0</div></div>
+</section>
+
+<section class="card">
+  <div class="card-head">
+    <h2>IQR Outlier Detection &amp; Winsorization Report</h2>
+    <a href="/api/download-cleaned/{{ active_key }}" class="btn btn-primary btn-sm">Download Cleaned CSV</a>
+  </div>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>Numeric Column</th><th>Q1 (25%)</th><th>Q3 (75%)</th><th>IQR</th><th>Lower Bound</th><th>Upper Bound</th><th>Outliers Capped</th></tr></thead>
+      <tbody id="outlierBody"></tbody>
+    </table>
+  </div>
+</section>
+
+<section class="card">
+  <div class="card-head"><h2>Column Missing-Value Imputation Audit</h2></div>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>Column</th><th>Missing Count (Raw)</th><th>Missing %</th><th>Treatment Strategy</th></tr></thead>
+      <tbody id="missingBody"></tbody>
+    </table>
+  </div>
+</section>
+{% endblock %}
+
+{% block scripts %}
+<script>
+  (async function loadQuality() {
+    const res = await fetch(`/api/analyze/${encodeURIComponent(ACTIVE_DATASET)}`);
+    const data = await res.json();
+    const s = data.cleaning_summary;
+    const totalOut = s.outlier_report.reduce((acc, o) => acc + o.outliers_detected, 0);
+    document.getElementById("qInit").textContent = s.initial_rows;
+    document.getElementById("qClean").textContent = s.cleaned_rows;
+    document.getElementById("qMiss").textContent = `${s.missing_cells_before} → ${s.missing_cells_after}`;
+    document.getElementById("qOut").textContent = totalOut;
+
+    document.getElementById("outlierBody").innerHTML = s.outlier_report.map(o => `
+      <tr>
+        <td><strong>${o.column}</strong></td>
+        <td>${o.q1}</td>
+        <td>${o.q3}</td>
+        <td>${o.iqr}</td>
+        <td>${o.lower_bound}</td>
+        <td>${o.upper_bound}</td>
+        <td><strong>${o.outliers_detected}</strong></td>
+      </tr>
+    `).join("") || `<tr><td colspan="7" style="color:var(--muted);">No numeric columns detected.</td></tr>`;
+
+    document.getElementById("missingBody").innerHTML = data.columns.map(c => `
+      <tr>
+        <td><strong>${c.name}</strong></td>
+        <td>${c.missing_before}</td>
+        <td>${c.missing_pct}%</td>
+        <td>${c.is_numeric ? "Median Imputation + IQR Clip" : "Mode Imputation + Case/Trim"}</td>
+      </tr>
+    `).join("");
+  })();
+</script>
+{% endblock %}
